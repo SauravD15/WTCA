@@ -1,0 +1,8 @@
+kpi,formula,notes
+Bounce Rate,=Bounces/Sessions,Lower is better
+Conversion Rate,=Transactions/Sessions,Higher is better
+AOV,=Revenue/Transactions,Average Order Value
+Pages per Session,=Pageviews/Sessions,Engagement proxy
+Revenue per Session,=Revenue/Sessions,Channel efficiency
+
+

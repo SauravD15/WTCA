@@ -1,0 +1,11 @@
+date,source_medium,sessions,users,pageviews,bounces,transactions,revenue
+2024-01-01,google / cpc,1200,950,3400,480,45,5200
+2024-01-01,facebook / paid,800,700,2100,360,22,2600
+2024-01-01,organic / search,1500,1200,4200,510,50,6100
+2024-01-01,email / newsletter,300,260,900,120,10,1200
+2024-01-02,google / cpc,1100,880,3200,450,41,4800
+2024-01-02,facebook / paid,750,660,2000,330,19,2300
+2024-01-02,organic / search,1600,1280,4400,520,54,6400
+2024-01-02,email / newsletter,290,250,870,118,9,1100
+
+
